@@ -1,4 +1,4 @@
-# NandurScan AI — Kode Deteksi Penyakit Tanaman
+# NandurScan AI — Deteksi Penyakit Tanaman
 
 Implementasi AI untuk fitur **NandurScan** dari proposal Nandur.AI (GEMASTIK XVIII).
 Deteksi penyakit tanaman real-time via kamera dengan bounding box overlay.

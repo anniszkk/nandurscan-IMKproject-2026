@@ -1,0 +1,18 @@
+# NandurScan - requirements.txt
+# Install: pip install -r requirements.txt
+
+# inti AI
+tensorflow>=2.13.0          # training + TFLite export
+# ATAU untuk device ringan (Raspberry Pi, Android):
+# tflite-runtime>=2.13.0    # hanya inference, jauh lebih kecil
+
+# Computer Vision
+opencv-python>=4.8.0        # kamera real-time + overlay
+Pillow>=10.0.0              # image loading
+
+# Data & Training
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Opsional: untuk training lebih cepat
+# tensorflow-gpu>=2.13.0    # jika ada GPU CUDA
